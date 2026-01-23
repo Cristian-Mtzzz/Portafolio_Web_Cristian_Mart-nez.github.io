@@ -2,7 +2,7 @@ function contacto() {
   alert(
     "Contacto:\n\n" +
     "Cristian Martínez\n" +
-    "Email: cristian@email.com\n" +
-    "LinkedIn: linkedin.com/in/cristian"
+    "Email: martinezcrist192@gmail.com\n" +
+    "LinkedIn: www.linkedin.com/in/cristian-martínez-a"
   );
 }
