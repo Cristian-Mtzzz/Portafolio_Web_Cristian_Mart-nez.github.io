@@ -176,7 +176,7 @@ button:focus-visible {
 .hero-portrait {
   position: absolute;
   z-index: -1;
-  top: 20%;
+  top: 28%;
   left: 50%;
   width: min(56vw, 620px);
   height: auto;
@@ -1787,7 +1787,7 @@ html.js [data-reveal].is-visible {
   }
 
   .hero-portrait {
-    top: 22%;
+    top: 28%;
     left: 52%;
     right: auto;
     width: min(54vw, 560px);
@@ -1937,7 +1937,7 @@ html.js [data-reveal].is-visible {
   }
 
   .hero-portrait {
-    top: 25%;
+    top: 28%;
     left: 51%;
     right: auto;
     width: min(91vw, 460px);
