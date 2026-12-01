@@ -14,7 +14,7 @@ python -m http.server 8000
 
 Después visita <http://localhost:8000>.
 
-La fotografía de perfil se encuentra en `assets/cristian-martinez.jpeg`.
+El retrato recortado con fondo transparente se encuentra en `assets/cristian-martinez.png`.
 
 ## Despliegue
 

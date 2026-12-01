@@ -175,34 +175,27 @@ button:focus-visible {
 
 .hero-portrait {
   position: absolute;
-  z-index: 0;
-  top: 16%;
-  right: clamp(1.5rem, 5vw, 5rem);
-  width: min(42vw, 500px);
-  height: min(62vh, 560px);
+  z-index: -1;
+  top: 9%;
+  left: 50%;
+  width: min(56vw, 620px);
+  height: auto;
+  aspect-ratio: 4 / 3;
   margin: 0;
-  overflow: hidden;
-  border: 6px solid rgba(255, 255, 255, 0.62);
-  border-radius: 48% 48% 24px 24px / 38% 38% 24px 24px;
-  background: #d9cec4;
-  box-shadow: 0 24px 64px rgba(53, 42, 33, 0.16);
+  overflow: visible;
+  transform: translateX(-50%);
   animation: portrait-arrive 1s 120ms cubic-bezier(0.18, 0.7, 0.2, 1) both;
 }
 
-.hero-portrait::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, transparent 62%, rgba(16, 16, 15, 0.16) 100%);
-  content: "";
-  pointer-events: none;
-}
-
 .hero-portrait img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 24%;
-  filter: saturate(0.84) contrast(1.02);
+  object-fit: contain;
+  object-position: center;
+  filter: saturate(0.92) contrast(1.02) drop-shadow(0 18px 22px rgba(37, 27, 17, 0.12));
+  mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
 }
 
 .hero-copy {
@@ -1795,9 +1788,9 @@ html.js [data-reveal].is-visible {
 
   .hero-portrait {
     top: 17%;
-    right: 0;
-    width: min(40vw, 400px);
-    height: min(57vh, 420px);
+    left: 52%;
+    right: auto;
+    width: min(54vw, 560px);
   }
 
   .hero-side-note {
@@ -1947,12 +1940,8 @@ html.js [data-reveal].is-visible {
     top: 17%;
     left: 51%;
     right: auto;
-    width: min(78vw, 370px);
-    height: auto;
-    aspect-ratio: 4 / 3;
+    width: min(91vw, 460px);
     transform: translateX(-50%);
-    border-width: 4px;
-    border-radius: 22px;
   }
 
   .hero-copy {
