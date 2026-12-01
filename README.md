@@ -16,4 +16,4 @@ La fotografía de perfil con fondo transparente se encuentra en `assets/cristian
 
 ## Despliegue
 
-Cada cambio en `main` se publica automáticamente en GitHub Pages mediante GitHub Actions.
+Configura GitHub Pages para publicar desde la rama `main` y la carpeta raíz (`/`). Cada cambio en `main` se publicará automáticamente.
