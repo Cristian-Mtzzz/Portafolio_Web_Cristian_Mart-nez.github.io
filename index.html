@@ -1,51 +1,282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <title>Portafolio | Cristian Martínez</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">  <!-- libreria logos-->
-</head>
-<body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3e8dc">
+    <meta
+      name="description"
+      content="Portafolio de Cristian Martínez: proyectos web, sistemas de gestión y experiencias digitales."
+    >
+    <title>Cristian Martínez — Desarrollador web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-<header class="navbar">
-  <div class="logo">Portafolio Cristian Martínez</div>
-  <nav>
-    <a href="#">Inicio</a>
-    <a href="#">Sobre mí</a>
-    <a href="#">Servicios</a>
-    <a href="#">Portafolio</a>
-    <a href="#">Contacto</a>
-  </nav>
-</header>
+    <header class="site-header">
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a class="nav-contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-label">Menú</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </header>
 
-<section class="hero">
-  <div class="hero-text">
-    <h1>Hola, soy <span>Cristian Martínez</span></h1>
-    <h2>Desarrollador Web</h2>
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-word" aria-hidden="true">Cristian</div>
+        <div class="hero-sun" aria-hidden="true"></div>
+        <figure class="hero-portrait">
+          <img
+            src="assets/cristian-martinez.png"
+            alt="Retrato de Cristian Martínez"
+            fetchpriority="high"
+          >
+        </figure>
+        <div class="hero-copy">
+          <p class="hero-greeting">Hola, soy</p>
+          <h1 id="hero-title">Cristian Martínez</h1>
+          <p class="hero-role">Estudiante <span>y</span> desarrollador web</p>
+          <p class="hero-description">
+            Diseño y desarrollo sitios web y sistemas que ayudan a resolver problemas reales.
+          </p>
+          <a class="round-link" href="#proyectos">
+            Explorar mi trabajo <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <p class="hero-side-note">Proyectos personales<br>y académicos</p>
+        <a class="scroll-cue" href="#sobre-mi" aria-label="Desplazarse a la siguiente sección">
+          <span></span> Desliza para conocerme
+        </a>
+      </section>
 
-    <p>
-      Desarrollo sitios web modernos, rápidos y atractivos, enfocados en una
-      excelente experiencia de usuario y un diseño limpio.
-    </p>
+      <section class="intro-section" id="sobre-mi" aria-labelledby="intro-title">
+        <div class="intro-inner">
+          <p class="section-kicker" data-reveal>Un poco sobre mí</p>
+          <h2 id="intro-title" data-reveal>
+            Convierto ideas y procesos en <span>experiencias digitales claras.</span>
+          </h2>
+          <div class="intro-bottom" data-reveal>
+            <p>
+              Soy estudiante y desarrollador web. Me enfoco en crear sitios responsivos y
+              sistemas de gestión interna, desde la estructura de datos hasta la interfaz
+              que usa cada persona.
+            </p>
+            <a class="pill-link" href="https://github.com/Cristian-Mtzzz" target="_blank" rel="noreferrer">
+              Más sobre mí <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
 
-    <div class="buttons">
-      <button class="primary" onclick="contacto()">Contactame</button>
-    </div>
+      <section class="services-section" aria-labelledby="services-title">
+        <div class="services-inner">
+          <h2 id="services-title" class="section-display" data-reveal>
+            Lo que puedo<br>construir contigo
+          </h2>
+          <div class="service-grid">
+            <article class="service-card service-sites" data-reveal>
+              <span class="service-symbol symbol-layout" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>Sitios web</h3>
+              <p>Páginas responsivas para presentar marcas, productos e ideas con claridad.</p>
+              <span class="service-number">Web</span>
+            </article>
+            <article class="service-card service-systems" data-reveal>
+              <span class="service-symbol symbol-flow" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>Sistemas de gestión</h3>
+              <p>Herramientas para organizar solicitudes, pacientes, usuarios y tareas.</p>
+              <span class="service-number">Apps</span>
+            </article>
+            <article class="service-card service-interface" data-reveal>
+              <span class="service-symbol symbol-ui" aria-hidden="true"><i></i><i></i></span>
+              <h3>Interfaces y componentes</h3>
+              <p>Experiencias web accesibles, consistentes y cómodas en cualquier pantalla.</p>
+              <span class="service-number">UI</span>
+            </article>
+            <article class="service-card service-backend" data-reveal>
+              <span class="service-symbol symbol-code" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Desarrollo full stack</h3>
+              <p>Conexión entre interfaz, lógica de negocio, API y base de datos.</p>
+              <span class="service-number">Code</span>
+            </article>
+          </div>
+        </div>
+      </section>
 
-    <div class="social">
-      <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
-      <a href="#"><i class="fab fa-telegram"></i> Telegram</a>
-      <a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
-    </div>
-  </div>
+      <section class="archive-section" id="proyectos" aria-labelledby="projects-title">
+        <div class="archive-heading" data-reveal>
+          <div>
+            <p class="section-kicker">Selección de GitHub</p>
+            <h2 id="projects-title" class="section-display">Archivo de proyectos</h2>
+          </div>
+          <p>Explora los sitios, sistemas y experimentos que he construido.</p>
+        </div>
 
-  <div class="hero-image">
-    <img src="IMG/foto perfil.jpeg" alt="Foto de perfil">
-  </div>
-</section>
+        <div class="project-filters" role="group" aria-label="Filtrar proyectos">
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="sistemas" aria-pressed="false">Sistemas</button>
+          <button type="button" data-filter="sitios" aria-pressed="false">Sitios web</button>
+          <button type="button" data-filter="ui" aria-pressed="false">UI y componentes</button>
+        </div>
 
-<script src="script.js"></script>
-</body>
+        <div class="project-grid">
+          <article class="project-card project-wide" data-category="sitios" data-reveal>
+            <a class="project-art project-art-taruma" href="https://github.com/Cristian-Mtzzz/Web-Taruma-Arquitectos" target="_blank" rel="noreferrer" aria-label="Abrir repositorio de Taruma Arquitectos">
+              <div class="taruma-ui">
+                <div class="taruma-brand">TARUMA <span>ESTUDIO&nbsp;&nbsp;&nbsp; PROYECTOS&nbsp;&nbsp;&nbsp; CONTACTO</span></div>
+                <div class="taruma-landscape">
+                  <div class="taruma-sun"></div><div class="taruma-building"><i></i><i></i><i></i></div>
+                  <strong>Espacios para<br>vivir mejor.</strong>
+                  <span>ARQUITECTURA · HONDURAS</span>
+                </div>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Taruma Arquitectos</h3><p>Sitio para mostrar proyectos, servicios y procesos de un estudio de arquitectura.</p></div>
+              <ul><li>TypeScript</li><li>Diseño responsivo</li></ul>
+              <a class="live-link" href="https://web-taruma-arquitectos.vercel.app/" target="_blank" rel="noreferrer">Ver sitio en vivo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="sitios" data-reveal>
+            <a class="project-art project-art-cafe" href="https://github.com/Cristian-Mtzzz/cafe-artesanal" target="_blank" rel="noreferrer" aria-label="Abrir repositorio Café Central">
+              <div class="cafe-menu">
+                <span>CAFÉ CENTRAL</span>
+                <strong>Una pausa<br>bien hecha.</strong>
+                <i class="coffee-bean"></i>
+                <small>CAFÉ · PAN · CONVERSACIÓN</small>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Café Central</h3><p>Catálogo web para productos de café, bebidas y panadería.</p></div>
+              <ul><li>HTML</li><li>Bootstrap</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="sistemas" data-reveal>
+            <a class="project-art project-art-mvc" href="https://github.com/Cristian-Mtzzz/mvc_Cristian-M" target="_blank" rel="noreferrer" aria-label="Abrir repositorio de framework PHP MVC">
+              <div class="code-window">
+                <div><i></i><i></i><i></i><span>src / Controllers / Index.php</span></div>
+                <pre><b>class</b> <em>Index</em> {
+  <strong>public function</strong> run() {
+    <em>$this</em>-&gt;render(
+      <i>"home"</i>
+    );
+  }
+}</pre>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Framework PHP MVC</h3><p>Base educativa para entender el patrón Modelo–Vista–Controlador.</p></div>
+              <ul><li>PHP</li><li>OOP</li><li>MVC</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ui" data-reveal>
+            <a class="project-art project-art-less" href="https://github.com/Cristian-Mtzzz/Componentes-con-Less" target="_blank" rel="noreferrer" aria-label="Abrir repositorio de componentes con Less">
+              <div class="less-components">
+                <span class="less-tag">LESS / UI KIT</span>
+                <div class="less-button">Botón principal <b>→</b></div>
+                <div class="less-row"><i></i><i></i><i></i><i></i></div>
+                <div class="less-card"><b>Un componente</b><span>Estilos reutilizables para la web.</span></div>
+                <div class="less-colors"><i></i><i></i><i></i></div>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Componentes con Less</h3><p>Ejercicio de interfaz con cinco componentes reutilizables.</p></div>
+              <ul><li>Less</li><li>Vite</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card project-wide" data-category="sitios" data-reveal>
+            <a class="project-art project-art-lessfolio" href="https://github.com/Cristian-Mtzzz/Portafolio" target="_blank" rel="noreferrer" aria-label="Abrir repositorio de portafolio hecho con Less">
+              <div class="lessfolio-ui">
+                <div class="lessfolio-nav">CM <span>INICIO&nbsp;&nbsp; SOBRE MÍ&nbsp;&nbsp; PROYECTOS</span></div>
+                <div class="lessfolio-body"><span>PORTAFOLIO WEB</span><b>Diseño que<br>habla por mí.</b><i>LESS · HTML · CSS</i></div>
+                <div class="lessfolio-swatch"><i></i><i></i><i></i></div>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Portafolio con Less</h3><p>Exploración de estilos y componentes para un sitio personal.</p></div>
+              <ul><li>HTML</li><li>Less</li><li>Vite</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="sistemas" data-reveal>
+            <a class="project-art project-art-unicah" href="https://github.com/Cristian-Mtzzz/correcciones-de-proyecto" target="_blank" rel="noreferrer" aria-label="Abrir repositorio del sistema universitario en C sharp">
+              <div class="unicah-ui">
+                <div class="uni-top"><b>U</b><span>SISTEMA ACADÉMICO</span><i></i></div>
+                <div class="uni-sidebar"></div>
+                <div class="uni-content"><span>Supervisión académica</span><strong>Gestión universitaria</strong><i></i><i></i><i></i></div>
+              </div>
+              <span class="art-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Supervisión académica</h3><p>Aplicación de escritorio para supervisión, formularios y reportes universitarios.</p></div>
+              <ul><li>C#</li><li>WinForms</li><li>.NET 8</li></ul>
+            </div>
+          </article>
+        </div>
+        <p class="archive-footnote">Cada vista es una representación visual del proyecto; visita el repositorio para ver el código.</p>
+      </section>
+
+      <section class="toolkit-section" aria-labelledby="toolkit-title">
+        <div class="toolkit-inner">
+          <div class="toolkit-heading">
+            <p class="section-kicker">Mi caja de herramientas</p>
+            <h2 id="toolkit-title" class="section-display">Tecnología para<br>hacerlo realidad.</h2>
+          </div>
+          <div class="toolkit-list" aria-label="Tecnologías">
+            <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Angular</span>
+            <span>Node.js</span><span>ASP.NET Core</span><span>PHP</span><span>Oracle</span>
+            <span>Less</span><span>Vite</span><span>Git</span><span>Figma</span>
+          </div>
+        </div>
+        <div class="tech-ribbon" aria-hidden="true">
+          <div class="tech-ribbon-track">
+            <span>JavaScript&nbsp; ✳ &nbsp;TypeScript&nbsp; ✳ &nbsp;React&nbsp; ✳ &nbsp;Angular&nbsp; ✳ &nbsp;Node.js&nbsp; ✳ &nbsp;PHP&nbsp; ✳ &nbsp;Oracle&nbsp; ✳ &nbsp;Less&nbsp; ✳ &nbsp;</span>
+            <span>JavaScript&nbsp; ✳ &nbsp;TypeScript&nbsp; ✳ &nbsp;React&nbsp; ✳ &nbsp;Angular&nbsp; ✳ &nbsp;Node.js&nbsp; ✳ &nbsp;PHP&nbsp; ✳ &nbsp;Oracle&nbsp; ✳ &nbsp;Less&nbsp; ✳ &nbsp;</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-orbit" aria-hidden="true"></div>
+        <div class="contact-inner" data-reveal>
+          <p class="section-kicker">¿Hacemos algo bueno?</p>
+          <h2 id="contact-title">Las buenas ideas<br>empiezan hablando.</h2>
+          <a class="contact-button" href="https://api.whatsapp.com/send?phone=50487384603" target="_blank" rel="noreferrer">
+            Escríbeme por WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <footer class="site-footer">
+          <a class="footer-mark" href="#inicio">CM<span>.</span></a>
+          <p>Desarrollado con curiosidad por Cristian Martínez.</p>
+          <div class="social-links">
+            <a href="https://github.com/Cristian-Mtzzz" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://api.whatsapp.com/send?phone=50487384603" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+            <a href="https://www.instagram.com/_cristian.mtzzz/" target="_blank" rel="noreferrer">Instagram ↗</a>
+          </div>
+          <small>© <span id="current-year"></span> Cristian Martínez</small>
+        </footer>
+      </section>
+    </main>
+  </body>
 </html>
