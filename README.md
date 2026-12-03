@@ -14,7 +14,7 @@ python -m http.server 8000
 
 Después visita <http://localhost:8000>.
 
-El retrato recortado con fondo transparente se encuentra en `assets/cristian-martinez.png`.
+El retrato recortado y optimizado en WebP, con fondo transparente, se encuentra en `assets/cristian-martinez.webp`.
 
 ## Despliegue
 
