@@ -1,21 +1,11 @@
 # Portafolio de Cristian Martínez
 
-Portafolio personal estático hecho con HTML, CSS y JavaScript. Incluye una galería con enlaces a los repositorios públicos de GitHub.
+Hola, soy **Cristian Martínez**
+
+Me dedico al desarrollo de software empresarial y soluciones web a medida, transformando procesos operativos en sistemas digitales eficientes y fáciles de usar. 
+
+Aquí encontrarás una selección de mis proyectos públicos en GitHub, el stack tecnológico que utilizo y mis enlaces de contacto profesional.
 
 ## Ver el sitio
 
-GitHub Pages: <https://cristian-mtzzz.github.io/Cristian_Mtz.github.io/>.
-
-Abre `index.html` en un navegador o inicia un servidor local desde esta carpeta:
-
-```powershell
-python -m http.server 8000
-```
-
-Después visita <http://localhost:8000>.
-
-El retrato recortado y optimizado en WebP, con fondo transparente, se encuentra en `assets/cristian-martinez.webp`.
-
-## Despliegue
-
-Configura GitHub Pages para publicar desde la rama `main` y la carpeta raíz (`/`). Cada cambio en `main` se publicará automáticamente.
+GitHub Pages: <https://cristian-mtzzz.github.io/Cristian_Mtz.github.io/>
