@@ -4,7 +4,7 @@ Portafolio personal estático hecho con HTML, CSS y JavaScript. Incluye una gale
 
 ## Ver el sitio
 
-GitHub Pages: <https://cristian-mtzzz.github.io/Portafolio_Web_Cristian_Mart-nez.github.io/>.
+GitHub Pages: <https://cristian-mtzzz.github.io/Cristian_Mtz.github.io/>.
 
 Abre `index.html` en un navegador o inicia un servidor local desde esta carpeta:
 
